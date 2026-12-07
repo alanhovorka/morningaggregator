@@ -25,11 +25,11 @@ SEND_EMAIL = True
 SMTP_SERVER = "smtp.gmail.com"  # Change to smtp.office365.com if using Outlook
 SMTP_PORT = 587
 # The account sending the email
-SENDER_EMAIL = "alanhovorka94@gmail.com" 
+SENDER_EMAIL = "EMAIL" 
 # Safely pulling the 16-digit app password from the .env file
 SENDER_PASSWORD = os.getenv('EMAIL_APP_PASSWORD') 
 # The recipient MUST be your work email connected to Microsoft 365/Power Automate
-TARGET_EMAIL = "ahovorka@postandcourier.com"
+TARGET_EMAIL = "EMAIL"
 
 # ==========================================================
 # PRIORITY KEYWORDS
