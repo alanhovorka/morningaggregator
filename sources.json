@@ -1,0 +1,44 @@
+{
+    "competitors": [
+        {
+            "name": "Live 5 News (WCSC)",
+            "url": "https://www.live5news.com/arc/outboundfeeds/rss/",
+            "type": "rss"
+        },
+        {
+            "name": "ABC News 4 (WCIV)",
+            "url": "https://abcnews4.com/news/local.rss",
+            "type": "rss"
+        },
+        {
+            "name": "Count on 2 (WCBD)",
+            "url": "https://www.counton2.com/feed/",
+            "type": "rss"
+        },
+        {
+            "name": "FITSNews",
+            "url": "https://www.fitsnews.com/feed/",
+            "type": "rss"
+        },
+        {
+            "name": "SC Daily Gazette",
+            "url": "https://scdailygazette.com/feed/",
+            "type": "rss"
+        },
+        {
+            "name": "WIS TV 10",
+            "url": "https://www.wistv.com/arc/outboundfeeds/rss/",
+            "type": "rss"
+        },
+        {
+            "name": "The State",
+            "url": "https://news.google.com/rss/search?q=site:thestate.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+            "type": "rss"
+        },
+        {
+            "name": "The Sun News (Myrtle Beach)",
+            "url": "https://news.google.com/rss/search?q=site:myrtlebeachonline.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+            "type": "rss"
+        }
+    ]
+}

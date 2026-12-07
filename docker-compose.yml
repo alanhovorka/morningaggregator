@@ -1,0 +1,19 @@
+services:
+  morning_aggregator:
+    # Build using the Dockerfile in this directory
+    build: .
+    container_name: morning_aggregator
+    env_file:
+    - .env
+    # MODULAR ARCHITECTURE: Shares the domestic VPN tunnel
+    network_mode: "container:gluetun_us"
+    restart: unless-stopped
+    # Forces Python to output logs in real-time
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TZ=America/New_York
+    # Volume maps the local files so you can edit code live
+    volumes:
+      - /path/toyour/file/morning_aggregator:/app
+    # Keeps the container awake and idling on the VPN tunnel. This relies on a separate docker container that runs the script behind a domestic VPN
+    command: sleep infinity

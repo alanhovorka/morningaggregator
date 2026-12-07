@@ -1,0 +1,7 @@
+feedparser
+pandas
+requests
+curl_cffi
+beautifulsoup4
+playwright
+python-dotenv
